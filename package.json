@@ -1,0 +1,28 @@
+{
+  "name": "mern_backend",
+  "version": "1.0.0",
+  "description": "\"a basic app to deploy\"",
+  "keywords": [
+    "node",
+    "chai"
+  ],
+  "homepage": "https://github.com/amishapatel00/MERN_BACKEND#readme",
+  "bugs": {
+    "url": "https://github.com/amishapatel00/MERN_BACKEND/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/amishapatel00/MERN_BACKEND.git"
+  },
+  "license": "ISC",
+  "author": "amisha patel",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
