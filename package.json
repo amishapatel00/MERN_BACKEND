@@ -16,9 +16,12 @@
   },
   "license": "ISC",
   "author": "Amisha patel",
-  "type": "commonjs",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "nodemon src/index"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.15"
   }
 }
