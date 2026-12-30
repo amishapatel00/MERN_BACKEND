@@ -1,10 +1,10 @@
 {
-  "name": "mern_backend",
+  "name": "backend_mern",
   "version": "1.0.0",
-  "description": "\"a basic app to deploy\"",
+  "description": "backend development",
   "keywords": [
-    "node",
-    "chai"
+    "javascript",
+    "backend"
   ],
   "homepage": "https://github.com/amishapatel00/MERN_BACKEND#readme",
   "bugs": {
@@ -15,14 +15,10 @@
     "url": "git+https://github.com/amishapatel00/MERN_BACKEND.git"
   },
   "license": "ISC",
-  "author": "amisha patel",
+  "author": "Amisha patel",
   "type": "commonjs",
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
-  },
-  "dependencies": {
-    "dotenv": "^18.0.10",
-    "express": "^5.3.0"
+    "test": "echo \"Error: no test specified\" && exit 1"
   }
 }
